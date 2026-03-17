@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="index,follow" />
+    <title>Privacy Policy • Unzzip Truth</title>
+    <meta
+      name="description"
+      content="Privacy Policy for the Unzzip Truth app (including payments, chat, and audio/video calls)."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #0b0d12;
+        --card: rgba(255, 255, 255, 0.06);
+        --border: rgba(255, 255, 255, 0.12);
+        --text: rgba(255, 255, 255, 0.92);
+        --muted: rgba(255, 255, 255, 0.72);
+        --accent: #ff8a00;
+        --link: #ffb35a;
+        --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+        --radius: 16px;
+        --max: 980px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+          "Apple Color Emoji", "Segoe UI Emoji";
+        background: radial-gradient(1200px 800px at 20% 0%, rgba(255, 138, 0, 0.22), transparent 60%),
+          radial-gradient(1000px 700px at 90% 10%, rgba(255, 179, 90, 0.12), transparent 55%),
+          linear-gradient(180deg, #0b0d12 0%, #0a0c10 100%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      header {
+        padding: 48px 20px 18px;
+      }
+
+      .wrap {
+        max-width: var(--max);
+        margin: 0 auto;
+      }
+
+      .hero {
+        border: 1px solid var(--border);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: 28px 22px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: rgba(0, 0, 0, 0.2);
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 0 6px rgba(255, 138, 0, 0.15);
+      }
+
+      h1 {
+        margin: 14px 0 8px;
+        font-size: clamp(28px, 4vw, 42px);
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+        max-width: 70ch;
+      }
+
+      main {
+        padding: 18px 20px 56px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .card {
+        border: 1px solid var(--border);
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: var(--radius);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        overflow: hidden;
+      }
+
+      details {
+        padding: 0;
+      }
+      summary {
+        cursor: pointer;
+        list-style: none;
+        padding: 16px 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        font-weight: 650;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .chev {
+        flex: 0 0 auto;
+        width: 22px;
+        height: 22px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        display: grid;
+        place-items: center;
+        color: var(--muted);
+        transition: transform 160ms ease;
+      }
+      details[open] .chev {
+        transform: rotate(180deg);
+      }
+
+      .body {
+        padding: 0 18px 18px;
+        color: var(--muted);
+      }
+
+      .body p {
+        margin: 0 0 10px;
+      }
+      .body ul {
+        margin: 0 0 10px 18px;
+        padding: 0;
+      }
+      .body li {
+        margin: 6px 0;
+      }
+
+      footer {
+        padding: 18px 20px 40px;
+        color: var(--muted);
+      }
+      .foot {
+        border-top: 1px solid var(--border);
+        padding-top: 16px;
+        font-size: 13px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+          "Courier New", monospace;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          scroll-behavior: auto !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="hero">
+          <div class="badge" aria-label="Last updated">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Last updated: <span class="mono">17 Mar 2026</span></span>
+          </div>
+          <h1>Privacy Policy</h1>
+          <p class="subtitle">
+            This Privacy Policy explains how <strong>Unzzip Truth</strong> collects, uses, shares, and
+            protects information when you use the app (including wallet recharges, chat, and audio/video calls).
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <div class="grid">
+          <div class="card">
+            <details open>
+              <summary>
+                <span>1. Overview</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>
+                  Unzzip Truth (“we”, “our”, “us”) takes your privacy seriously. This policy describes
+                  what information we collect, how we use it, and when we share it.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>2. Information We Collect</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p><strong>Information you provide</strong> may include:</p>
+                <ul>
+                  <li>Name, phone number, email (if used)</li>
+                  <li>Date of birth, time of birth, place of birth, gender</li>
+                  <li>Support messages and requests</li>
+                </ul>
+                <p><strong>Information collected automatically</strong> may include:</p>
+                <ul>
+                  <li>Device identifiers and basic app activity/diagnostic information</li>
+                  <li>Push notification identifiers (e.g., FCM token, OneSignal identifiers)</li>
+                </ul>
+                <p><strong>Chat/Call data</strong>:</p>
+                <ul>
+                  <li>
+                    To provide chat and real-time audio/video calling, the app exchanges messages and
+                    call session metadata (such as session IDs/status) with our servers and communication providers.
+                  </li>
+                </ul>
+                <p>
+                  We do not intentionally collect your contacts, SMS messages, or phone call logs from your device.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>3. Payments & Wallet Recharges</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>
+                  Wallet recharges are processed through <strong>PayPal</strong> checkout. Payment details
+                  (such as card/bank information) are handled by PayPal and are not stored by the app.
+                </p>
+                <p>
+                  We may receive limited payment-related information (e.g., order ID, transaction status, amount)
+                  to confirm the recharge and update your wallet balance.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>4. Permissions We Request</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li><strong>Microphone</strong>: required for audio calls</li>
+                  <li><strong>Camera</strong>: required for video calls</li>
+                  <li><strong>Notifications</strong>: for call/chat requests, updates, and alerts</li>
+                  <li><strong>Internet/Network</strong>: required to connect to our services</li>
+                </ul>
+                <p>You can deny permissions, but some features may not work.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>5. How We Use Information</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>We use information to:</p>
+                <ul>
+                  <li>Create and manage your account and authenticate you</li>
+                  <li>Provide chat and calling features</li>
+                  <li>Enable wallet recharges and show transaction history</li>
+                  <li>Send notifications and important updates</li>
+                  <li>Provide customer support, prevent fraud/abuse, and improve the app</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>6. How We Share Information</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>We share information only as needed to operate the app, including with:</p>
+                <ul>
+                  <li><strong>PayPal</strong> (to process payments)</li>
+                  <li><strong>Firebase</strong> (authentication, messaging)</li>
+                  <li><strong>OneSignal</strong> (push notifications)</li>
+                  <li><strong>Agora</strong> (chat and real-time voice/video)</li>
+                </ul>
+                <p>
+                  We may also share information to comply with legal obligations, enforce our terms, or
+                  protect users and the platform. We do not sell your personal data.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>7. Data Retention</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>
+                  We retain account and transactional data as long as necessary to provide the service,
+                  comply with legal/accounting requirements, resolve disputes, and enforce agreements.
+                  You may request deletion of your account, subject to applicable laws and legitimate business needs.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>8. Security</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>
+                  We use reasonable technical and organizational safeguards to protect information.
+                  However, no method of transmission or storage is 100% secure and we cannot guarantee absolute security.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>9. Children’s Privacy</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>
+                  The app is not intended for children under 13. We do not knowingly collect personal information from children.
+                  If you believe a child provided information, contact us so we can take appropriate action.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>10. Your Choices</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <ul>
+                  <li>You can manage camera/microphone/notification permissions in your device settings.</li>
+                  <li>You can contact us for access, deletion, or other privacy requests.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>11. Changes to This Policy</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>
+                  We may update this policy from time to time. We will post the updated version on this page and/or inside the app.
+                  Continued use of the app after changes means you accept the updated policy.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="card">
+            <details>
+              <summary>
+                <span>12. Contact Us</span>
+                <span class="chev" aria-hidden="true">⌄</span>
+              </summary>
+              <div class="body">
+                <p>
+                  Email:
+                  <a href="mailto:support@unzziptruth.com">support@unzziptruth.com</a>
+                  <span class="mono"></span>
+                </p>
+                <p>Developer/Business name: <strong>Unzzip Truth</strong></p>
+                <p>Address: <span class="mono">(418, HQ, DDPM Boulevard, Above Oisa HyperMart, Haridwar-ByPass Road, Dehradun - 248121)</span></p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot">
+          <span>© <span id="y"></span> Unzzip Truth</span>
+          <span class="mono">/privacy-policy</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
